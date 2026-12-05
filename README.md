@@ -12,6 +12,7 @@
 
 <p align="center">
   <a href="Ten_Telescopes_2_Inch_Focuser_Rev01.pdf">Build manual</a> ·
+  <a href="https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser/releases/latest">Releases</a> ·
   <a href="https://youtu.be/elHSBOO0oG0">Build video</a> ·
   <a href="https://www.tentelescopes.com/post/repeatable-to-the-step-our-3d-printed-two-inch-focuser">How it works</a> ·
   <a href="https://discord.gg/kwv2z3wfGd">Discord</a>
@@ -75,7 +76,7 @@ The full step by step build manual is here: [Ten Telescopes 2 Inch Focuser Build
 
 1. **Read the [build manual](Ten_Telescopes_2_Inch_Focuser_Rev01.pdf)** and watch the [build video](https://youtu.be/elHSBOO0oG0).
 2. **Calibrate your printer for shrinkage first.** When it's right, a 2" accessory slides into the drawtube with no slop.
-3. **Print the parts** from [`STL Files`](STL%20Files). The STL files are already oriented for printing. Print the planetary gearsets with a 0.2 mm nozzle if you can. They come out much smoother.
+3. **Print the parts** from [`STL Files`](STL%20Files). The STL files are already oriented for printing, and we placed supports in the design where they're needed, so you don't have to add any. Print one of each part. The two planetary gearsets are 3MF files that print already assembled; use a 0.2 mm nozzle for them if you can, as they come out much smoother. We recommend printing both drawtubes in black.
 4. **Pick a drawtube:**
    - The **3D printed drawtube**, the budget option. It's the one Indigo used for the results above.
    - A **CNC machined drawtube.** It is coming to the online shop as part of a focuser kit (manual pages 56 to 58).
