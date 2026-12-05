@@ -38,7 +38,7 @@ This is the focuser on our [Skyward 200](https://github.com/TenTelescopes/Skywar
 
 <p align="center">
   <img src="images/gallery/focuser-build-committee.jpg" alt="The Ten Telescopes build committee holding a batch of finished red focusers and solar filters" width="32%">
-  <img src="images/gallery/focuser-on-astrograph.jpg" alt="The focuser with a camera on a Skyward 200 Astrograph in the workshop" width="32%">
+  <img src="images/gallery/skyward150-indigo-dusk.jpg" alt="Setting up Indigo, a purple Skyward 150 Astrograph with this focuser, at dusk" width="32%">
   <img src="images/gallery/skyward200-astrograph-filter-wheel.jpg" alt="The focuser carrying a filter wheel and camera on a Skyward 200 Astrograph" width="32%">
 </p>
 
@@ -47,12 +47,21 @@ This is the focuser on our [Skyward 200](https://github.com/TenTelescopes/Skywar
 On June 22, 2026, on our Skyward 150 Astrograph "Indigo" with a ZWO EAF and a ZWO ASIAIR, the autofocus stepped across about 300 steps and every point sat close to a clean V-curve. It then came back to position 52285, right at the bottom of the curve. Indigo was using the budget 3D printed drawtube and a budget coma corrector.
 
 <p align="center">
-  <img src="images/focuser-vcurve.jpg" alt="ASIAIR V-curve of star size against EAF position" width="32%">
-  <img src="images/focuser-autofocus.jpg" alt="ASIAIR autofocus succeeded at position 52285" width="32%">
-  <img src="images/focuser-m101.jpg" alt="M101, the Pinwheel Galaxy, through the Skyward 150 Astrograph Indigo that night" width="24%">
+  <img src="images/focuser-vcurve.jpg" alt="ASIAIR V-curve of star size against EAF position" width="48%">
+  <img src="images/focuser-autofocus.jpg" alt="ASIAIR autofocus succeeded at position 52285" width="48%">
 </p>
 
 The whole story is in [Repeatable to the Step: Our 3D Printed Two Inch Focuser](https://www.tentelescopes.com/post/repeatable-to-the-step-our-3d-printed-two-inch-focuser).
+
+## Through the focuser
+
+<p align="center">
+  <img src="images/gallery/skyward150-astrograph-elephant-trunk-vasu.jpg" alt="The Elephant Trunk Nebula in SHO with a Skyward 150 Astrograph. Image: Vasu Maini" width="32%">
+  <img src="images/gallery/skyward150-astrograph-m81-m82-vasu.jpg" alt="M81 and M82 with a Skyward 150 Astrograph. Image: Vasu Maini" width="32%">
+  <img src="images/gallery/skyward150-astrograph-rosette-vasu.jpg" alt="The Rosette Nebula in HSO with a Skyward 150 Astrograph. Image: Vasu Maini" width="32%">
+</p>
+
+Deep sky images by Vasu Maini with his Skyward 150 Astrograph. Read how he went from the visual Skyward 150 to these in [Built, Not Bought](https://www.tentelescopes.com/post/built-not-bought).
 
 ## Watch the build
 
@@ -93,7 +102,7 @@ The full step by step build manual is here: [Ten Telescopes 2 Inch Focuser Build
 | [`STL Files`](STL%20Files) | Focuser body, drawtubes, coarse and fine focus parts, plunger, transfer plate, planetary gearsets (3MF) and a 2" to 1.25" adapter |
 | [`STL Files/Alternative Drawtube`](STL%20Files/Alternative%20Drawtube) | Drilling jig and sleeve for an aluminum drawtube |
 | [`STL Files/EAF Adapters`](STL%20Files/EAF%20Adapters) | Offset blocks for mounting an electronic auto focuser |
-| [`2 Inch Collimation Tool.stl`](2%20Inch%20Collimation%20Tool.stl) | A 2" collimation tool |
+| [`STL Files/2 Inch Collimation Tool.stl`](STL%20Files/2%20Inch%20Collimation%20Tool.stl) | A 2" collimation tool |
 
 ## License
 
