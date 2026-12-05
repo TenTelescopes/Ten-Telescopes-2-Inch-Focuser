@@ -72,7 +72,7 @@ The full step by step build manual is here: [Ten Telescopes 2 Inch Focuser Build
 3. **Print the parts** from [`STL Files`](STL%20Files). The STL files are already oriented for printing. Print the planetary gearsets with a 0.2 mm nozzle if you can. They come out much smoother.
 4. **Pick a drawtube:**
    - The **3D printed drawtube**, the budget option. It's the one Indigo used for the results above.
-   - A **CNC machined drawtube.** You can buy it as part of a focuser kit from the [online shop](https://www.tentelescopes.com/kits) (manual pages 56 to 58).
+   - A **CNC machined drawtube.** It is coming to the online shop as part of a focuser kit (manual pages 56 to 58).
    - A **DIY aluminum drawtube.** Print the drilling jig and the Hybrid Drawtube Sleeve in [`Alternative Drawtube`](STL%20Files/Alternative%20Drawtube), then drill and tap an aluminum tube (manual pages 59 and 60).
 5. **Ask questions** in [#skyward-build-questions on Discord](https://discord.gg/kwv2z3wfGd).
 
