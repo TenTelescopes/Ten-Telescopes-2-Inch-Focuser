@@ -67,6 +67,12 @@ Not sure which focuser to use? [Skyward Telescope Focuser Options](https://youtu
 
 The full step by step build manual is here: [Ten Telescopes 2 Inch Focuser Build Manual, Rev01 (PDF, 7 MB)](Ten_Telescopes_2_Inch_Focuser_Rev01.pdf). It covers printer calibration, every assembly step, the drawtube options and mounting the focuser on a Skyward or on your own telescope. The [bill of materials (PDF)](Ten_Telescopes_2_Inch_Focuser_BOM_Rev01.pdf) lists every part, how many you need and the manual page that uses it.
 
+<p align="center">
+  <a href="Ten_Telescopes_2_Inch_Focuser_Rev01.pdf">
+    <img src="images/focuser-manual-cover.jpg" alt="The cover of the Ten Telescopes 2 inch focuser assembly manual" width="720">
+  </a>
+</p>
+
 1. **Read the [build manual](Ten_Telescopes_2_Inch_Focuser_Rev01.pdf)** and watch the [build video](https://youtu.be/elHSBOO0oG0).
 2. **Calibrate your printer for shrinkage first.** When it's right, a 2" accessory slides into the drawtube with no slop.
 3. **Print the parts** from [`STL Files`](STL%20Files). The STL files are already oriented for printing. Print the planetary gearsets with a 0.2 mm nozzle if you can. They come out much smoother.
