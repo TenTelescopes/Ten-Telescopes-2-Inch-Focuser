@@ -11,6 +11,7 @@
 </p>
 
 <p align="center">
+  <a href="Ten_Telescopes_2_Inch_Focuser_Rev01.pdf">Build manual</a> ·
   <a href="https://youtu.be/elHSBOO0oG0">Build video</a> ·
   <a href="https://www.tentelescopes.com/post/repeatable-to-the-step-our-3d-printed-two-inch-focuser">How it works</a> ·
   <a href="https://discord.gg/kwv2z3wfGd">Discord</a>
@@ -64,18 +65,23 @@ Not sure which focuser to use? [Skyward Telescope Focuser Options](https://youtu
 
 ## Start here
 
-1. **Watch the [build video](https://youtu.be/elHSBOO0oG0).**
+The full step by step build manual is here: [Ten Telescopes 2 Inch Focuser Build Manual, Rev01 (PDF, 7 MB)](Ten_Telescopes_2_Inch_Focuser_Rev01.pdf). It covers printer calibration, every assembly step, the drawtube options and mounting the focuser on a Skyward or on your own telescope. The [bill of materials (PDF)](Ten_Telescopes_2_Inch_Focuser_BOM_Rev01.pdf) lists every part, how many you need and the manual page that uses it.
+
+1. **Read the [build manual](Ten_Telescopes_2_Inch_Focuser_Rev01.pdf)** and watch the [build video](https://youtu.be/elHSBOO0oG0).
 2. **Calibrate your printer for shrinkage first.** When it's right, a 2" accessory slides into the drawtube with no slop.
-3. **Print the parts** from [`STL Files`](STL%20Files). Print the planetary gearsets with a 0.2 mm nozzle if you can. They come out much smoother.
+3. **Print the parts** from [`STL Files`](STL%20Files). The STL files are already oriented for printing. Print the planetary gearsets with a 0.2 mm nozzle if you can. They come out much smoother.
 4. **Pick a drawtube:**
    - The **3D printed drawtube**, the budget option. It's the one Indigo used for the results above.
-   - A **DIY metal drawtube.** Print the drilling jig in [`Alternative Drawtube`](STL%20Files/Alternative%20Drawtube) and use it to drill and tap an aluminum tube.
+   - A **CNC machined drawtube.** You can buy it as part of a focuser kit from the [online shop](https://www.tentelescopes.com/kits) (manual pages 56 to 58).
+   - A **DIY aluminum drawtube.** Print the drilling jig and the Hybrid Drawtube Sleeve in [`Alternative Drawtube`](STL%20Files/Alternative%20Drawtube), then drill and tap an aluminum tube (manual pages 59 and 60).
 5. **Ask questions** in [#skyward-build-questions on Discord](https://discord.gg/kwv2z3wfGd).
 
 ## What's in this repo
 
 | File or folder | What's inside |
 |---|---|
+| [`Ten_Telescopes_2_Inch_Focuser_Rev01.pdf`](Ten_Telescopes_2_Inch_Focuser_Rev01.pdf) | The build manual, 68 pages |
+| [`Ten_Telescopes_2_Inch_Focuser_BOM_Rev01.pdf`](Ten_Telescopes_2_Inch_Focuser_BOM_Rev01.pdf) | Bill of materials and tools list, also as an [Excel file](Ten_Telescopes_2_Inch_Focuser_BOM_Rev01.xlsx) |
 | [`STL Files`](STL%20Files) | Focuser body, drawtubes, coarse and fine focus parts, plunger, transfer plate, planetary gearsets (3MF) and a 2" to 1.25" adapter |
 | [`STL Files/Alternative Drawtube`](STL%20Files/Alternative%20Drawtube) | Drilling jig and sleeve for an aluminum drawtube |
 | [`STL Files/EAF Adapters`](STL%20Files/EAF%20Adapters) | Offset blocks for mounting an electronic auto focuser |
