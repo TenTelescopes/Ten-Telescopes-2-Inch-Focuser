@@ -77,6 +77,7 @@ The full step by step build manual is here: [Ten Telescopes 2 Inch Focuser Build
 1. **Read the [build manual](Ten_Telescopes_2_Inch_Focuser_Rev01.pdf)** and watch the [build video](https://youtu.be/elHSBOO0oG0).
 2. **Calibrate your printer for shrinkage first.** When it's right, a 2" accessory slides into the drawtube with no slop.
 3. **Print the parts** from [`STL Files`](STL%20Files). The STL files are already oriented for printing, and we placed supports in the design where they're needed, so you don't have to add any. Print one of each part. The two planetary gearsets are 3MF files that print already assembled; use a 0.2 mm nozzle for them if you can, as they come out much smoother. We recommend printing both drawtubes in black.
+   - **Filament:** we recommend ABS or ASA, because they resist creep best. They need an enclosed printer, and they give off fumes as they print, so ventilate the room or use an enclosure with a filter. PETG is OK if that's what you can print. See manual page 6.
 4. **Pick a drawtube:**
    - The **3D printed drawtube**, the budget option. It's the one Indigo used for the results above.
    - A **CNC machined drawtube.** It is coming to the online shop as part of a focuser kit (manual pages 56 to 58).
