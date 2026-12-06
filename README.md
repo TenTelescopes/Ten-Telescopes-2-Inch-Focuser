@@ -71,6 +71,14 @@ Deep sky images by Vasu Maini with his Skyward 150 Astrograph. Read how he went 
   </a>
 </p>
 
+<p align="center">
+  <a href="https://youtu.be/elHSBOO0oG0?t=182"><img src="images/gallery/focuser-build-inserts.jpg" alt="Pressing heat-set inserts into the focuser body with a soldering iron" width="32%"></a>
+  <a href="https://youtu.be/elHSBOO0oG0?t=1140"><img src="images/gallery/focuser-build-body.jpg" alt="Fitting the drawtube into the focuser body on the cutting mat" width="32%"></a>
+  <a href="https://youtu.be/elHSBOO0oG0?t=2100"><img src="images/gallery/focuser-build-assembly.jpg" alt="Fitting the focus knobs onto the nearly finished focuser" width="32%"></a>
+</p>
+
+Heat-set inserts, the drawtube going in, and the knobs going on. Click a photo to jump to that part of the video.
+
 Not sure which focuser to use? [Skyward Telescope Focuser Options](https://youtu.be/q8hDdoA1VfE) is a quick overview of the focusers you can buy or build for a Skyward.
 
 ## Start here
