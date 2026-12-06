@@ -85,6 +85,8 @@ Not sure which focuser to use? [Skyward Telescope Focuser Options](https://youtu
 
 The full step by step build manual is here: [Ten Telescopes 2 Inch Focuser Build Manual, Rev01 (PDF, 7 MB)](Ten_Telescopes_2_Inch_Focuser_Rev01.pdf). It covers printer calibration, every assembly step, the drawtube options and mounting the focuser on a Skyward or on your own telescope. The [bill of materials (PDF)](Ten_Telescopes_2_Inch_Focuser_BOM_Rev01.pdf) lists every part, how many you need and the manual page that uses it.
 
+If you'd rather not source the hardware yourself, the [Ten Telescopes 2" Focuser Kit](https://tundra3d.ca/products/ten-telescopes-2-focuser-kit) has everything apart from the printed parts. It is sold and shipped by our sister company, Tundra 3D.
+
 <p align="center">
   <a href="Ten_Telescopes_2_Inch_Focuser_Rev01.pdf">
     <img src="images/focuser-manual-cover.jpg" alt="The cover of the Ten Telescopes 2 inch focuser assembly manual" width="720">
@@ -97,8 +99,8 @@ The full step by step build manual is here: [Ten Telescopes 2 Inch Focuser Build
    - **Filament:** we recommend ABS or ASA, because they resist creep best. They need an enclosed printer, and they give off fumes as they print, so ventilate the room or use an enclosure with a filter. PETG is OK if that's what you can print. See manual page 6.
 4. **Pick a drawtube:**
    - The **3D printed drawtube**, the budget option. It's the one Indigo used for the results above.
-   - A **CNC machined drawtube.** It is coming to the online shop as part of a focuser kit (manual pages 56 to 58).
-   - A **DIY aluminum drawtube.** Print the drilling jig and the Hybrid Drawtube Sleeve in [`Alternative Drawtube`](STL%20Files/Alternative%20Drawtube), then drill and tap an aluminum tube (manual pages 59 and 60).
+   - A **CNC machined drawtube.** It is an add-on to the [focuser kit](https://tundra3d.ca/products/ten-telescopes-2-focuser-kit) in the online shop (manual pages 56 to 58).
+   - A **DIY aluminum drawtube.** Print the drilling jig and the Hybrid Drawtube Sleeve in [`Alternative Drawtube`](STL%20Files/Alternative%20Drawtube), then drill and tap an aluminum tube (manual pages 59 and 60). Use your own tube, or add the tube blank to the focuser kit.
 5. **Ask questions** in [#skyward-build-questions on Discord](https://discord.gg/kwv2z3wfGd).
 
 ## What's in this repo
