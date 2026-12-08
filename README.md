@@ -12,6 +12,7 @@
 
 <p align="center">
   <a href="https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser/releases/latest/download/Ten_Telescopes_2_Inch_Focuser_Build_Manual.pdf">Build manual</a> ·
+  <a href="https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser/releases/latest/download/Ten_Telescopes_2_Inch_Focuser_STL_Files.zip">STL files (zip)</a> ·
   <a href="https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser/releases/latest">Releases</a> ·
   <a href="https://youtu.be/elHSBOO0oG0">Build video</a> ·
   <a href="https://www.tentelescopes.com/post/repeatable-to-the-step-our-3d-printed-two-inch-focuser">How it works</a> ·
@@ -95,7 +96,7 @@ If you'd rather not source the hardware yourself, the [Ten Telescopes 2" Focuser
 
 1. **Read the [build manual](https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser/releases/latest/download/Ten_Telescopes_2_Inch_Focuser_Build_Manual.pdf)** and watch the [build video](https://youtu.be/elHSBOO0oG0).
 2. **Calibrate your printer for shrinkage first.** When it's right, a 2" accessory slides into the drawtube with no slop.
-3. **Print the parts** from [`STL Files`](STL%20Files). The STL files are already oriented for printing, and we placed supports in the design where they're needed, so you don't have to add any. Print one of each part. The two planetary gearsets are 3MF files that print already assembled; use a 0.2 mm nozzle for them if you can, as they come out much smoother. We recommend printing both drawtubes in black.
+3. **Print the parts.** Download them all in one file, [Ten_Telescopes_2_Inch_Focuser_STL_Files.zip](https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser/releases/latest/download/Ten_Telescopes_2_Inch_Focuser_STL_Files.zip), or browse [`STL Files`](STL%20Files). The STL files are already oriented for printing, and we placed supports in the design where they're needed, so you don't have to add any. Print one of each part. The two planetary gearsets are 3MF files that print already assembled; use a 0.2 mm nozzle for them if you can, as they come out much smoother. We recommend printing both drawtubes in black.
    - **Filament:** we recommend ABS or ASA, because they resist creep best. They need an enclosed printer, and they give off fumes as they print, so ventilate the room or use an enclosure with a filter. PETG is OK if that's what you can print. See manual page 6.
 4. **Pick a drawtube:**
    - The **3D printed drawtube**, the budget option. It's the one Indigo used for the results above.
@@ -109,6 +110,7 @@ If you'd rather not source the hardware yourself, the [Ten Telescopes 2" Focuser
 |---|---|
 | [`Ten_Telescopes_2_Inch_Focuser_Build_Manual.pdf`](https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser/releases/latest/download/Ten_Telescopes_2_Inch_Focuser_Build_Manual.pdf) | The build manual, 68 pages |
 | [`Ten_Telescopes_2_Inch_Focuser_BOM.pdf`](https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser/releases/latest/download/Ten_Telescopes_2_Inch_Focuser_BOM.pdf) | Bill of materials and tools list, also as an [Excel file](https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser/releases/latest/download/Ten_Telescopes_2_Inch_Focuser_BOM.xlsx) |
+| [`Ten_Telescopes_2_Inch_Focuser_STL_Files.zip`](https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser/releases/latest/download/Ten_Telescopes_2_Inch_Focuser_STL_Files.zip) | Every STL and 3MF file below in one download |
 | [`STL Files`](STL%20Files) | Focuser body, drawtubes, coarse and fine focus parts, plunger, transfer plate, planetary gearsets (3MF) and a 2" to 1.25" adapter |
 | [`STL Files/Alternative Drawtube`](STL%20Files/Alternative%20Drawtube) | Drilling jig and sleeve for an aluminum drawtube |
 | [`STL Files/EAF Adapters`](STL%20Files/EAF%20Adapters) | Offset blocks for mounting an electronic auto focuser |
