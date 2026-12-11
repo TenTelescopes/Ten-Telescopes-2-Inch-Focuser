@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/focuser-on-astrograph-closeup.jpg" alt="Close-up of the 3D printed Ten Telescopes 2 inch focuser on a Skyward 200 Astrograph, driven by a red electronic autofocuser" width="720">
+  <img src="images/focuser-hero.jpg" alt="The 3D printed Ten Telescopes 2 inch focuser in black on a red Skyward tube, with a red electronic autofocuser" width="720">
 </p>
 
 <h1 align="center">Ten Telescopes 2 Inch Focuser</h1>
