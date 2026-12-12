@@ -108,7 +108,7 @@ If you'd rather not source the hardware yourself, the [Ten Telescopes 2" Focuser
 
 | File or folder | What's inside |
 |---|---|
-| [`Ten_Telescopes_2_Inch_Focuser_Build_Manual.pdf`](https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser/releases/latest/download/Ten_Telescopes_2_Inch_Focuser_Build_Manual.pdf) | The build manual, 68 pages |
+| [`Ten_Telescopes_2_Inch_Focuser_Build_Manual.pdf`](https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser/releases/latest/download/Ten_Telescopes_2_Inch_Focuser_Build_Manual.pdf) | The build manual, 69 pages |
 | [`Ten_Telescopes_2_Inch_Focuser_BOM.pdf`](https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser/releases/latest/download/Ten_Telescopes_2_Inch_Focuser_BOM.pdf) | Bill of materials and tools list, also as an [Excel file](https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser/releases/latest/download/Ten_Telescopes_2_Inch_Focuser_BOM.xlsx) |
 | [`Ten_Telescopes_2_Inch_Focuser_STL_Files.zip`](https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser/releases/latest/download/Ten_Telescopes_2_Inch_Focuser_STL_Files.zip) | Every STL and 3MF file below in one download |
 | [`STL Files`](STL%20Files) | Focuser body, drawtubes, coarse and fine focus parts, plunger, transfer plate, planetary gearsets (3MF) and a 2" to 1.25" adapter |
