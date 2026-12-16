@@ -44,6 +44,16 @@ This is the focuser on our [Skyward 200](https://github.com/TenTelescopes/Skywar
   <img src="images/gallery/skyward200-astrograph-filter-wheel.jpg" alt="The focuser carrying a filter wheel and camera on a Skyward 200 Astrograph" width="32%">
 </p>
 
+### Builds
+
+Students and builders putting their own focusers together.
+
+<p align="center">
+  <img src="images/gallery/focuser-builds-student-and-mentor.jpg" alt="A student and a mentor working on a focuser together" width="32%">
+  <img src="images/gallery/focuser-builds-red-focuser.jpg" alt="A student assembling a red focuser at a build event" width="32%">
+  <img src="images/gallery/focuser-builds-pink-telescope.jpg" alt="A builder with a pink telescope carrying the focuser and a red autofocuser" width="32%">
+</p>
+
 ## Autofocus results
 
 On June 22, 2026, on our Skyward 150 Astrograph "Indigo" with a ZWO EAF and a ZWO ASIAIR, the autofocus stepped across about 300 steps and every point sat close to a clean V-curve. It then came back to position 52285, right at the bottom of the curve. Indigo was using the budget 3D printed drawtube and a budget coma corrector.
