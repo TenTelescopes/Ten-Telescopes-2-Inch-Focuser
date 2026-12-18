@@ -7,7 +7,7 @@
 <p align="center">
   <strong>A heavy duty 2" Crayford focuser you can 3D print, with premium performance at a fraction of the cost.</strong><br>
   Focus by hand with a 9:1 fine focus, or let an electronic auto focuser (EAF) do it.<br>
-  Free to build. Part of <a href="https://www.tentelescopes.com">Ten Telescopes</a> in Guelph, Ontario. Start here: <a href="https://www.tentelescopes.com/?utm_source=github&utm_medium=referral&utm_campaign=start_here">tentelescopes.com</a>
+  Free to build. Part of <a href="https://www.tentelescopes.com">Ten Telescopes</a> in Guelph, Ontario. Start here: <a href="https://www.tentelescopes.com/start-here?utm_source=github&utm_medium=referral&utm_campaign=start_here">tentelescopes.com</a>
 </p>
 
 <p align="center">
@@ -132,7 +132,7 @@ If you'd rather not source the hardware yourself, the [Ten Telescopes 2" Focuser
 - **Documentation:** a step by step manual for each design, and a Teacher Edition for classes and clubs.
 - **Community:** people who have built these answer questions and share their builds on [Discord](https://discord.gg/kwv2z3wfGd).
 
-Start here: [tentelescopes.com](https://www.tentelescopes.com/?utm_source=github&utm_medium=referral&utm_campaign=start_here)
+Start here: [tentelescopes.com](https://www.tentelescopes.com/start-here?utm_source=github&utm_medium=referral&utm_campaign=start_here)
 
 ## License
 
