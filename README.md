@@ -111,7 +111,7 @@ If you'd rather not source the hardware yourself, the [Ten Telescopes 2" Focuser
    - The **3D printed drawtube**, the budget option. It's the one Indigo used for the results above.
    - A **CNC machined drawtube.** It is an add-on to the [focuser kit](https://tundra3d.ca/products/ten-telescopes-2-focuser-kit?utm_source=github&utm_medium=referral&utm_campaign=readme) in the online shop (manual pages 56 to 58).
    - A **DIY aluminum drawtube.** Print the drilling jig and the Hybrid Drawtube Sleeve in [`Alternative Drawtube`](STL%20Files/Alternative%20Drawtube), then drill and tap an aluminum tube (manual pages 59 and 60). Use your own tube, or add the tube blank to the focuser kit.
-3. **Share.** Ask questions in #skyward-build-questions and post your finished focuser on [Discord](https://discord.gg/kwv2z3wfGd). If your school blocks Discord, email admin@tentelescopes.com.
+3. **Share.** Ask questions in #skyward-build-questions and post your finished focuser on [Discord](https://discord.gg/kwv2z3wfGd). If your school blocks Discord, use our [help form](https://www.tentelescopes.com/build?help&utm_source=github&utm_medium=referral&utm_campaign=readme) or email admin@tentelescopes.com.
 
 ## What's in this repo
 
