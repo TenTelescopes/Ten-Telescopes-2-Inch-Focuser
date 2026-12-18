@@ -7,7 +7,7 @@
 <p align="center">
   <strong>A heavy duty 2" Crayford focuser you can 3D print, with premium performance at a fraction of the cost.</strong><br>
   Focus by hand with a 9:1 fine focus, or let an electronic auto focuser (EAF) do it.<br>
-  Free to build, from <a href="https://www.tentelescopes.com">Ten Telescopes</a> in Guelph, Ontario.
+  Free to build. Part of <a href="https://www.tentelescopes.com">Ten Telescopes</a> in Guelph, Ontario. Start here: <a href="https://www.tentelescopes.com/?utm_source=github&utm_medium=referral&utm_campaign=start_here">tentelescopes.com</a>
 </p>
 
 <p align="center">
@@ -93,11 +93,11 @@ Heat-set inserts, the drawtube going in, and the knobs going on. Click a photo t
 
 Not sure which focuser to use? [Skyward Telescope Focuser Options](https://youtu.be/q8hDdoA1VfE) is a quick overview of the focusers you can buy or build for a Skyward.
 
-## Start here
+## Build one
 
 The full step by step build manual is here: [Ten Telescopes 2 Inch Focuser Build Manual (PDF, 7 MB)](https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser/releases/latest/download/Ten_Telescopes_2_Inch_Focuser_Build_Manual.pdf). It covers printer calibration, every assembly step, the drawtube options and mounting the focuser on a Skyward or on your own telescope. The [bill of materials (PDF)](https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser/releases/latest/download/Ten_Telescopes_2_Inch_Focuser_BOM.pdf) lists every part, how many you need and the manual page that uses it.
 
-If you'd rather not source the hardware yourself, the [Ten Telescopes 2" Focuser Kit](https://tundra3d.ca/products/ten-telescopes-2-focuser-kit?utm_source=github&utm_medium=referral&utm_campaign=readme) has everything apart from the printed parts. It is sold and shipped by our sister company, Tundra 3D.
+If you'd rather not source the hardware yourself, the [Ten Telescopes 2" Focuser Kit](https://tundra3d.ca/products/ten-telescopes-2-focuser-kit?utm_source=github&utm_medium=referral&utm_campaign=readme), sold at tundra3d.ca, has everything apart from the printed parts. You print those or have them printed.
 
 <p align="center">
   <a href="https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser/releases/latest/download/Ten_Telescopes_2_Inch_Focuser_Build_Manual.pdf">
@@ -105,15 +105,13 @@ If you'd rather not source the hardware yourself, the [Ten Telescopes 2" Focuser
   </a>
 </p>
 
-1. **Read the [build manual](https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser/releases/latest/download/Ten_Telescopes_2_Inch_Focuser_Build_Manual.pdf)** and watch the [build video](https://youtu.be/elHSBOO0oG0).
-2. **Calibrate your printer for shrinkage first.** When it's right, a 2" accessory slides into the drawtube with no slop.
-3. **Print the parts.** Download them all in one file, [Ten_Telescopes_2_Inch_Focuser_STL_Files.zip](https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser/releases/latest/download/Ten_Telescopes_2_Inch_Focuser_STL_Files.zip), or browse [`STL Files`](STL%20Files). The STL files are already oriented for printing, and we placed supports in the design where they're needed, so you don't have to add any. Want the parts already laid out? On [MakerWorld](https://makerworld.com/en/models/3822778-heavy-duty-2-crayford-telescope-focuser) and [Printables](https://www.printables.com/model/1960094-heavy-duty-2-crayford-telescope-focuser) they come arranged on build plates with print settings, ready to open in your slicer and print. The STL zip has every part if you'd rather arrange them yourself. Print one of each part. The two planetary gearsets are 3MF files that print already assembled; use a 0.2 mm nozzle for them if you can, as they come out much smoother. We recommend printing both drawtubes in black.
+1. **Print.** Read the [build manual](https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser/releases/latest/download/Ten_Telescopes_2_Inch_Focuser_Build_Manual.pdf) and watch the [build video](https://youtu.be/elHSBOO0oG0). Then calibrate your printer for shrinkage. When it's right, a 2" accessory slides into the drawtube with no slop. Then print the parts. Download them all in one file, [Ten_Telescopes_2_Inch_Focuser_STL_Files.zip](https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser/releases/latest/download/Ten_Telescopes_2_Inch_Focuser_STL_Files.zip), or browse [`STL Files`](STL%20Files). The STL files are already oriented for printing, and we placed supports in the design where they're needed, so you don't have to add any. Want the parts already laid out? On [MakerWorld](https://makerworld.com/en/models/3822778-heavy-duty-2-crayford-telescope-focuser) and [Printables](https://www.printables.com/model/1960094-heavy-duty-2-crayford-telescope-focuser) they come arranged on build plates with print settings, ready to open in your slicer and print. The STL zip has every part if you'd rather arrange them yourself. Print one of each part. The two planetary gearsets are 3MF files that print already assembled; use a 0.2 mm nozzle for them if you can, as they come out much smoother. We recommend printing both drawtubes in black.
    - **Filament:** we recommend ABS or ASA, because they resist creep best. They need an enclosed printer, and they give off fumes as they print, so ventilate the room or use an enclosure with a filter. PETG is OK if that's what you can print. See manual page 6.
-4. **Pick a drawtube:**
+2. **Build.** Pick a drawtube, then follow the build manual step by step:
    - The **3D printed drawtube**, the budget option. It's the one Indigo used for the results above.
    - A **CNC machined drawtube.** It is an add-on to the [focuser kit](https://tundra3d.ca/products/ten-telescopes-2-focuser-kit?utm_source=github&utm_medium=referral&utm_campaign=readme) in the online shop (manual pages 56 to 58).
    - A **DIY aluminum drawtube.** Print the drilling jig and the Hybrid Drawtube Sleeve in [`Alternative Drawtube`](STL%20Files/Alternative%20Drawtube), then drill and tap an aluminum tube (manual pages 59 and 60). Use your own tube, or add the tube blank to the focuser kit.
-5. **Ask questions** in [#skyward-build-questions on Discord](https://discord.gg/kwv2z3wfGd).
+3. **Share.** Ask questions in #skyward-build-questions and post your finished focuser on [Discord](https://discord.gg/kwv2z3wfGd). If your school blocks Discord, email admin@tentelescopes.com.
 
 ## What's in this repo
 
@@ -126,6 +124,15 @@ If you'd rather not source the hardware yourself, the [Ten Telescopes 2" Focuser
 | [`STL Files/Alternative Drawtube`](STL%20Files/Alternative%20Drawtube) | Drilling jig and sleeve for an aluminum drawtube |
 | [`STL Files/EAF Adapters`](STL%20Files/EAF%20Adapters) | Offset blocks for mounting an electronic auto focuser |
 | [`STL Files/2 Inch Collimation Tool.stl`](STL%20Files/2%20Inch%20Collimation%20Tool.stl) | A 2" collimation tool |
+
+## Part of Ten Telescopes
+
+- **Hardware:** the [Skyward 150](https://github.com/TenTelescopes/Skyward150), the [Skyward 200](https://github.com/TenTelescopes/Skyward200) and the [2 inch focuser](https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser), free to build. Ten Telescopes kits, sold at [tundra3d.ca](https://tundra3d.ca/?utm_source=github&utm_medium=referral&utm_campaign=readme), have the optics and hardware. You print the parts or have them printed.
+- **Software:** [Ten Push](https://github.com/TenTelescopes/ten-push), a free phone app that shows where to point the telescope. Made for the Skywards, and works on any telescope with a phone attached. In beta. [Try it on a phone](https://push.tentelescopes.com/).
+- **Documentation:** a step by step manual for each design, and a Teacher Edition for classes and clubs.
+- **Community:** people who have built these answer questions and share their builds on [Discord](https://discord.gg/kwv2z3wfGd).
+
+Start here: [tentelescopes.com](https://www.tentelescopes.com/?utm_source=github&utm_medium=referral&utm_campaign=start_here)
 
 ## License
 
